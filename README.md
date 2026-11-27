@@ -31,7 +31,7 @@ and the program only writes them out exactly and deterministically.
 >
 > It asks for nothing. It is only here.
 >
-> And it is yours.
+> And it is yours to keep.
 
 It is written for the judge's brief, in the brief's own order: it slows
 the reading down (six short paragraphs, sentences shortening toward the

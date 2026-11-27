@@ -39,7 +39,7 @@ const TEXT = [
   "So I left something small here instead. A smooth stone from a river, the kind that fits in a closed hand. It is still a little cool.",
   "In a closed hand it warms, slowly. Water smoothed it that way, over years, never hurrying, never asking to be noticed.",
   "It asks for nothing. It is only here.",
-  "And it is yours.",
+  "And it is yours to keep.",
 ].join("\n\n");
 
 // The gate: 1 to 1,000 characters, counted as Unicode code points,
